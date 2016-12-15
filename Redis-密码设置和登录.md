@@ -17,3 +17,6 @@ sudo kill pid
 OK
 
 
+**在Java编程中获取连接后要在Jedis对象后加上**
+
+`jedis.auth("设置的密码");`
